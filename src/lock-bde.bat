@@ -5,3 +5,4 @@
 
 @echo off
 manage-bde -lock %~d1 -ForceDismount
+pause
